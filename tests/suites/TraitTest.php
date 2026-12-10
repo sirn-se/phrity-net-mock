@@ -91,8 +91,8 @@ class TraitTest extends TestCase
         $this->assertInstanceOf(StackItem::class, $item);
         $item = $this->expectSocketStreamGetMetadata();
         $this->assertInstanceOf(StackItem::class, $item);
-        $this->assertInstanceOf(StackItem::class, $item);
         $item = $this->expectContext();
+        $this->assertInstanceOf(StackItem::class, $item);
         $client->connect();
     }
 
